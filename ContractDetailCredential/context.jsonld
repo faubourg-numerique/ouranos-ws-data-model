@@ -1,0 +1,8 @@
+{
+    "@context": {
+        "ContractDetailCredential": "https://ngsi-ld.ouranos-ws.com/ContractDetailCredential",
+        "credentialType": "https://ngsi-ld.ouranos-ws.com/credentialType",
+        "hasContractDetail": "https://ngsi-ld.ouranos-ws.com/hasContractDetail",
+        "serializedCredential": "https://ngsi-ld.ouranos-ws.com/serializedCredential"
+    }
+}
