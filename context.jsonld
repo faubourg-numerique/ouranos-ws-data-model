@@ -155,6 +155,7 @@
         "scopeName": "https://ngsi-ld.ouranos-ws.com/scopeName",
         "scopeType": "https://ngsi-ld.ouranos-ws.com/scopeType",
         "serializedCredential": "https://ngsi-ld.ouranos-ws.com/serializedCredential",
+        "serviceType": "https://ngsi-ld.ouranos-ws.com/serviceType",
         "sequenceNumber": "https://ngsi-ld.ouranos-ws.com/sequenceNumber",
         "stakeholderDid": "https://ngsi-ld.ouranos-ws.com/stakeholderDid",
         "stakeholderName": "https://ngsi-ld.ouranos-ws.com/stakeholderName",
