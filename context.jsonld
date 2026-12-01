@@ -112,6 +112,7 @@
         "implementationName": "https://ngsi-ld.ouranos-ws.com/implementationName",
         "implementationVersion": "https://ngsi-ld.ouranos-ws.com/implementationVersion",
         "inputParameters": "https://ngsi-ld.ouranos-ws.com/inputParameters",
+        "isAsynchronous": "https://ngsi-ld.ouranos-ws.com/isAsynchronous",
         "isDemand": "https://ngsi-ld.ouranos-ws.com/isDemand",
         "isOffer": "https://ngsi-ld.ouranos-ws.com/isOffer",
         "isPhysical": "https://ngsi-ld.ouranos-ws.com/isPhysical",
