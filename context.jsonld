@@ -52,6 +52,8 @@
         "childWoTObject": "https://ngsi-ld.ouranos-ws.com/childWoTObject",
         "clientId": "https://ngsi-ld.ouranos-ws.com/clientId",
         "clientSecret": "https://ngsi-ld.ouranos-ws.com/clientSecret",
+        "command": "https://ngsi-ld.ouranos-ws.com/command",
+        "commandType": "https://ngsi-ld.ouranos-ws.com/commandType",
         "contextBrokerTenant": "https://ngsi-ld.ouranos-ws.com/contextBrokerTenant",
         "credentialType": "https://ngsi-ld.ouranos-ws.com/credentialType",
         "contractType": "https://ngsi-ld.ouranos-ws.com/contractType",

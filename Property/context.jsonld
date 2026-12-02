@@ -1,6 +1,8 @@
 {
     "@context": {
         "Property": "https://ngsi-ld.ouranos-ws.com/Property",
+        "command": "https://ngsi-ld.ouranos-ws.com/command",
+        "commandType": "https://ngsi-ld.ouranos-ws.com/commandType",
         "description": "https://ngsi-ld.ouranos-ws.com/description",
         "geoPropertyGeographic": "https://ngsi-ld.ouranos-ws.com/geoPropertyGeographic",
         "geoPropertyNgsiLdType": "https://ngsi-ld.ouranos-ws.com/geoPropertyNgsiLdType",
